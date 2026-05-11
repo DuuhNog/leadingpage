@@ -149,10 +149,10 @@
 <body class="bg-brand-darkest text-white antialiased overflow-x-hidden">
 
   <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="#inicio" class="flex items-center gap-3 group">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-4 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2 sm:gap-3 group">
         <div class="relative">
-          <img src="logo.png" alt="ENT Logo" class="h-9 w-auto">
+          <img src="logo.png" alt="ENT Logo" class="h-7 sm:h-9 w-auto">
         </div>
         <div class="hidden sm:block">
           <span class="font-display font-bold text-white text-sm tracking-wide">EN TECHNOLOGY Ltda</span>
@@ -169,14 +169,14 @@
         </a>
       </nav>
 
-      <button id="menuBtn" class="md:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-1.5" onclick="toggleMenu()">
+      <button id="menuBtn" class="md:hidden relative w-7 h-7 flex flex-col justify-center items-center gap-1.5" onclick="toggleMenu()">
         <span class="w-6 h-0.5 bg-gray-400 transition-all duration-300 origin-center" id="bar1"></span>
         <span class="w-6 h-0.5 bg-gray-400 transition-all duration-300" id="bar2"></span>
         <span class="w-4 h-0.5 bg-gray-400 transition-all duration-300 origin-center ml-auto" id="bar3"></span>
       </button>
     </div>
 
-    <div id="mobileMenu" class="mobile-menu md:hidden bg-brand-darker/95 backdrop-blur-xl border-t border-white/5">
+    <div id="mobileMenu" class="mobile-menu md:hidden absolute top-full left-0 right-0 bg-brand-darker/95 backdrop-blur-xl border-t border-white/5">
       <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col gap-6">
         <a href="#inicio" onclick="toggleMenu()" class="font-display text-lg text-gray-300 hover:text-cyan-400 transition-colors">Início</a>
         <a href="#diferenciais" onclick="toggleMenu()" class="font-display text-lg text-gray-300 hover:text-cyan-400 transition-colors">Diferenciais</a>
